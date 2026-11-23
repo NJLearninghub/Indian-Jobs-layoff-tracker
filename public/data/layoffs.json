@@ -2279,6 +2279,25 @@
    "overlap": 0,
    "year": "2026",
    "month": "2026-11"
+  },
+  {
+   "id": "E121",
+   "date": "2026-02-10",
+   "company": "AUMOVIO India GCC",
+   "sector": "Automotive & EV",
+   "segment": "MNC / Big Tech",
+   "jobs": 1000,
+   "jobs_reported": "~1,000 of ~6,000 India staff (part of ~4,000 global cuts; most by end-2026)",
+   "pct": "~16–17%",
+   "reason": "Restructuring",
+   "type": "Layoff",
+   "city": "Pan-India",
+   "status": "Confirmed",
+   "source": "Outlook Business (company statement to Moneycontrol)",
+   "url": "https://www.outlookbusiness.com/corporate/aumovios-indian-gcc-to-cut-1000-jobs-as-part-of-global-layoffs",
+   "overlap": 0,
+   "year": "2026",
+   "month": "2026-02"
   }
  ]
 }
