@@ -2260,6 +2260,25 @@
    "overlap": 0,
    "year": "2025",
    "month": "2025-12"
+  },
+  {
+   "id": "E120",
+   "date": "2026-11-19",
+   "company": "Salesforce India",
+   "sector": "Software & SaaS",
+   "segment": "MNC / Big Tech",
+   "jobs": null,
+   "jobs_reported": "Not disclosed (part of global round; staff on garden leave to 1 Feb 2027)",
+   "pct": "",
+   "reason": "Restructuring",
+   "type": "Layoff",
+   "city": "Pan-India",
+   "status": "Developing",
+   "source": "Business Today",
+   "url": "https://www.businesstoday.in/technology/news/story/salesforce-layoffs-in-india-employees-get-garden-leave-share-exit-terms-and-check-severance-568359-2026-11-19",
+   "overlap": 0,
+   "year": "2026",
+   "month": "2026-11"
   }
  ]
 }

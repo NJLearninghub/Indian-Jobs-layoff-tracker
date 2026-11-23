@@ -48,11 +48,11 @@
    "id": "G5",
    "source": "PLFS monthly (Govt)",
    "metric": "Unemployment rate",
-   "value": 5,
+   "value": 4.9,
    "unit": "%",
-   "period": "Sep 2026",
-   "read": "Down from 5.2% a year earlier; urban 6.9%, urban women 9.2%. The broadest measure: covers all work, not only formal jobs.",
-   "url": "https://ddnews.gov.in/en/urban-workforce-participation-improves-in-september-female-lfpr-reaches-highest-level-since-october-2025/",
+   "period": "Oct 2026",
+   "read": "Down from 5.0% in September and 5.2% a year earlier; urban 6.7%, urban women 8.7%; female LFPR 35.0%. The broadest measure: covers all work, not only formal jobs.",
+   "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794821636269_817c2262-e357-4db4-924d-486d18de277b_Monthly_Press_note_PLFS_Oct_2026.pdf",
    "type": "Government"
   },
   {
