@@ -834,6 +834,23 @@
    "url": "https://testbook.com/news/rrb-isolated-categories-vacancy-2026-out/"
   },
   {
+   "id": "D16",
+   "kind": "Hiring now",
+   "body": "State: Uttar Pradesh",
+   "label": "UP TGT teachers (aided secondary schools)",
+   "year": "",
+   "value": 17735,
+   "sanctioned": null,
+   "filled": null,
+   "vacant": null,
+   "vacancy_pct": null,
+   "unit": "vacancies",
+   "period": "Notified 23 Oct 2026",
+   "detail": "UPESSC Advt 07/2026; boys' schools 16,193, girls' 1,542; Hindi 2,791, English 2,517, Science 2,493. Exam 23–24 Dec 2026.",
+   "source": "Testbook (UPESSC notification)",
+   "url": "https://testbook.com/news/up-tgt-vacancy-2026-notification-out/"
+  },
+  {
    "id": "S3687",
    "kind": "SSC CGL 2026 by department",
    "body": "SSC CGL",
