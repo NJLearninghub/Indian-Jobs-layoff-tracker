@@ -2431,6 +2431,25 @@
    "overlap": 0,
    "year": "2026",
    "month": "2026-12"
+  },
+  {
+   "id": "E129",
+   "date": "2026-11-27",
+   "company": "HSBC India",
+   "sector": "Banking & Financial Services",
+   "segment": "MNC / Big Tech",
+   "jobs": null,
+   "jobs_reported": "Several hundred finance roles (Bloomberg); Hyderabad and Pune finance roles consolidated into Chennai, Gurugram and Bengaluru, relocation offered",
+   "pct": "",
+   "reason": "Restructuring",
+   "type": "Layoff",
+   "city": "Hyderabad, Pune",
+   "status": "Reported",
+   "source": "ThePrint (Bloomberg)",
+   "url": "https://theprint.in/india/hsbc-reshuffles-india-operations-hundreds-of-jobs-may-be-hit/3110566/",
+   "overlap": 0,
+   "year": "2026",
+   "month": "2026-11"
   }
  ]
 }

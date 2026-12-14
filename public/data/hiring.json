@@ -4,67 +4,67 @@
    "id": "H01",
    "kind": "Sector YoY",
    "label": "Automotive",
-   "value": 36,
+   "value": 16,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
-   "detail": "White-collar job postings; auto R&D roles +53%, procurement +50%",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
+   "detail": "White-collar job postings; foreign auto MNCs +35%; consumer durables +31%",
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H02",
    "kind": "Sector YoY",
    "label": "BPO/ITES",
-   "value": 17,
+   "value": 7,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
    "detail": "White-collar job postings",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H03",
    "kind": "Sector YoY",
    "label": "GCCs",
-   "value": 18,
+   "value": 7,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
    "detail": "White-collar job postings",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H04",
    "kind": "Sector YoY",
    "label": "IT and software services",
-   "value": 5,
+   "value": -5,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
-   "detail": "White-collar job postings; software engineering & QA roles across all sectors only +1%",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
+   "detail": "White-collar job postings",
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H05",
    "kind": "Sector YoY",
    "label": "Pharma/biotech",
-   "value": -4,
+   "value": -7,
    "unit": "%",
-   "period": "Sep 2026 vs Sep 2025",
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
    "detail": "White-collar job postings",
-   "source": "Naukri JobSpeak",
-   "url": "https://www.thepeoplesboard.com/news/ai-ml-hiring-20-september-naukri-jobspeak-2026/"
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H06",
    "kind": "Sector YoY",
    "label": "FMCG",
-   "value": 6,
+   "value": -7,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
-   "detail": "White-collar job postings; FMCG production roles +40%, sales -5%",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
+   "detail": "White-collar job postings",
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H07",
@@ -92,23 +92,23 @@
    "id": "H09",
    "kind": "Hotspot",
    "label": "AI / ML roles",
-   "value": 32,
+   "value": 20,
    "unit": "% YoY",
-   "period": "Oct 2026 vs Oct 2025",
-   "detail": "Fastest-growing role family on Naukri; overall white-collar hiring up 14% (index 2,836 vs 2,480)",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
+   "detail": "Fastest-growing role family on Naukri; overall white-collar hiring up 2% (index 2,785 vs 2,741)",
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H10",
    "kind": "Hotspot",
    "label": "Hyderabad",
-   "value": 15,
+   "value": 6,
    "unit": "% YoY",
-   "period": "Oct 2026 vs Oct 2025",
-   "detail": "Fastest-growing metro for white-collar hiring; Gujarat cities led emerging markets (Gandhinagar +48%, Surat +36%)",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
+   "detail": "Fastest-growing metro; Bengaluru +2%, Mumbai and Delhi -3%; Ranchi +14%, Raipur +13% among smaller cities",
+   "source": "Naukri JobSpeak (IANS via Nation Press)",
+   "url": "https://www.nationpress.com/business/auto-drives-2percent-rise-in-white-collar-hiring"
   },
   {
    "id": "H11",
@@ -136,34 +136,34 @@
    "id": "H13",
    "kind": "Experience YoY",
    "label": "Fresher (0–3 years)",
-   "value": 15,
+   "value": -0.5,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
-   "detail": "Fresher postings",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
+   "detail": "Fresher postings, broadly flat",
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H14",
    "kind": "Experience YoY",
    "label": "Senior (13+ years)",
-   "value": 22,
+   "value": 10,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
-   "detail": "Postings for 13–16 years' experience; 16+ years also +22%",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
+   "detail": "Postings for 13–15 years' experience; 16+ years also +10%",
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   },
   {
    "id": "H15",
    "kind": "Skill YoY",
    "label": "AI / ML / data",
-   "value": 32,
+   "value": 20,
    "unit": "%",
-   "period": "Oct 2026 vs Oct 2025",
+   "period": "Oct–Nov 2026 vs Oct–Nov 2025",
    "detail": "AI/ML role postings",
-   "source": "Naukri JobSpeak (ANI via The Tribune)",
-   "url": "https://www.tribuneindia.com/news/business/indias-white-collar-hiring-rises-14-in-october-manufacturing-leads-with-39-growth-report"
+   "source": "Naukri JobSpeak (IANS)",
+   "url": "https://www.newkerala.com/news/a/consumer-durables-auto-sectors-post-double-digit-hiring-growth-158.htm"
   }
  ]
 }
