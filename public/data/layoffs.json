@@ -2450,6 +2450,44 @@
    "overlap": 0,
    "year": "2026",
    "month": "2026-11"
+  },
+  {
+   "id": "E130",
+   "date": "2026-11-11",
+   "company": "Tide India (member business wind-down)",
+   "sector": "Fintech & Payments",
+   "segment": "MNC / Big Tech",
+   "jobs": 400,
+   "jobs_reported": "~400 (India member-facing business wound down; ~800-strong Hyderabad centre and Delhi operations centre retained)",
+   "pct": "",
+   "reason": "Restructuring",
+   "type": "Layoff",
+   "city": "Hyderabad, Delhi",
+   "status": "Confirmed",
+   "source": "Tide (company statement)",
+   "url": "https://www.tide.co/en-IN/blog/tide-update/tide-india-strategic-announcement/",
+   "overlap": 0,
+   "year": "2026",
+   "month": "2026-11"
+  },
+  {
+   "id": "E131",
+   "date": "2026-12-18",
+   "company": "GCC job cuts, past 12 months (industry estimate via ET)",
+   "sector": "Banking & Financial Services",
+   "segment": "MNC / Big Tech",
+   "jobs": 8000,
+   "jobs_reported": "~8,000–10,000 across 15–20 global capability centres in the past 12 months, mostly banking and technology",
+   "pct": "",
+   "reason": "Restructuring",
+   "type": "Industry estimate",
+   "city": "Pan-India",
+   "status": "Reported",
+   "source": "Business Today (Economic Times industry estimates)",
+   "url": "https://www.businesstoday.in/technology/news/story/global-firms-are-expanding-in-india-so-why-are-gcc-jobs-disappearing-574205-2026-12-18",
+   "overlap": 0,
+   "year": "2026",
+   "month": "2026-12"
   }
  ]
 }
